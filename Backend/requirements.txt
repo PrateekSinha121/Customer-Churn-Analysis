@@ -1,0 +1,31 @@
+# Core dependencies
+Flask
+Flask-RESTful
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+psycopg2-binary
+python-dotenv
+
+# ML dependencies
+pandas
+numpy
+scikit-learn
+joblib
+
+# File handling dependencies
+openpyxl
+python-magic
+Werkzeug
+
+# Security
+passlib[bcrypt]
+
+# Frontend integration
+flask-cors
+gunicorn
+
+# Testing and code quality
+pytest
+black
+flake8
